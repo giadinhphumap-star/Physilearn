@@ -1,0 +1,6 @@
+{
+  "name": "PHYSILEARN – Physics Learning Hub",
+  "description": "Nền tảng học tập Vật lý THPT lớp 10, 11, 12 tích hợp AI Tutor, AI Vision Solver, Sổ tay công thức KaTeX, Phòng thí nghiệm 2D tương tác, Thư viện Video bài giảng và Ngân hàng bài tập.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
